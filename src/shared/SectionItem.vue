@@ -18,7 +18,7 @@
 @media screen and (max-width: $mobileSize) {
   .section {
     flex-direction: column;
-    padding: 88px 0 0 0;
+    padding: 64px 0 0 0;
   }
 }
 </style>

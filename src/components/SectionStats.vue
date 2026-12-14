@@ -43,10 +43,6 @@
 <style lang="scss" scoped>
 @use "@/assets/scss/variables.scss" as *;
 
-.title {
-  max-width: inherit;
-}
-
 .chart-section {
   width: 600px;
   max-width: 100%;

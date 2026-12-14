@@ -94,3 +94,146 @@
     @apply bg-background text-foreground;
   }
 }
+
+#download {
+  scroll-margin-top: 88px;
+}
+
+.doc-content {
+  width: 100%;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 5.5rem 1.5rem 4rem;
+  box-sizing: border-box;
+  color: #d4d4d4;
+  font-size: 1.0625rem;
+  line-height: 1.75;
+}
+
+.doc-content h1 {
+  margin: 0 0 1rem;
+  color: #f7f7f5;
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.doc-content h2 {
+  margin: 2.5rem 0 1rem;
+  color: #f7f7f5;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.doc-content h3 {
+  margin: 2rem 0 0.75rem;
+  color: #f7f7f5;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.doc-content h4 {
+  margin: 0 0 1rem;
+  color: #f7f7f5;
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.doc-content p {
+  margin: 0 0 1rem;
+}
+
+.doc-content ul,
+.doc-content ol {
+  margin: 0 0 1.25rem;
+  padding-left: 1.4rem;
+}
+
+.doc-content ul li {
+  list-style: disc;
+  margin-bottom: 0.5rem;
+}
+
+.doc-content ol li {
+  list-style: decimal;
+  margin-bottom: 0.5rem;
+}
+
+.doc-content li::marker {
+  color: #fdcd56;
+}
+
+.doc-content a {
+  color: #fdcd56;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  overflow-wrap: anywhere;
+}
+
+.doc-content a:hover {
+  color: #f09440;
+}
+
+.doc-content strong,
+.doc-content b {
+  color: #f7f7f5;
+  font-weight: 700;
+}
+
+.doc-content img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.doc-content .lead {
+  color: #f7f7f5;
+  font-size: 1.25rem;
+  line-height: 1.55;
+}
+
+.doc-content .callout {
+  margin: 0 0 2rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid rgba(253, 205, 86, 0.45);
+  border-radius: 12px;
+  background-color: rgba(253, 205, 86, 0.08);
+}
+
+.doc-content .callout > :last-child {
+  margin-bottom: 0;
+}
+
+.doc-content .content-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2.5rem;
+}
+
+@media (max-width: 856px) {
+  .doc-content {
+    padding: 4.75rem 1rem 3rem;
+    font-size: 1rem;
+    line-height: 1.65;
+  }
+
+  .doc-content .lead {
+    font-size: 1.125rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .doc-content h1 {
+    font-size: 1.75rem;
+  }
+
+  .doc-content h2 {
+    font-size: 1.4rem;
+  }
+}

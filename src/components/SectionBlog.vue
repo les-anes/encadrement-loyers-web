@@ -195,7 +195,7 @@
 <style lang="scss">
 .twitter-tweet,
 .article {
-  width: 350px !important;
+  width: min(350px, 100%) !important;
   margin-top: 0 !important;
   height: fit-content;
 }
@@ -204,9 +204,9 @@
   display: flex;
   justify-content: space-evenly;
   flex-wrap: wrap;
+  gap: 2rem 1rem;
 
   & > * {
-    margin-bottom: 2rem;
     max-width: 100%;
   }
 

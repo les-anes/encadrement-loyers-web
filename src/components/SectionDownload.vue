@@ -4,6 +4,10 @@
       Extensions
     </SectionTitle>
     <SectionRightPart>
+      <p class="intro">
+        Installez gratuitement l'extension sur Chrome ou Firefox : elle analyse
+        les annonces que vous consultez et affiche le prix maximum autorisé.
+      </p>
       <ButtonGroup />
     </SectionRightPart>
   </Section>
@@ -17,4 +21,7 @@ import ButtonGroup from '@/components/ButtonGroup.vue'
 </script>
 
 <style lang="scss" scoped>
+.intro {
+  margin-bottom: 1.25rem;
+}
 </style>

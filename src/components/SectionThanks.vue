@@ -125,34 +125,53 @@ import SectionTitle from "@/shared/SectionTitleItem.vue";
 }
 
 .data-provider {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-evenly;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem 1rem;
+  align-items: start;
+  justify-items: center;
+  text-align: center;
 }
 
 .data-provider > .image {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  padding: 0 2em 2em;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.data-provider > .image span {
+  font-size: 0.875rem;
+  line-height: 1.4;
 }
 
 .data-provider img {
-  width: 250px;
+  width: 100%;
+  max-width: 160px;
+  height: 72px;
+  object-fit: contain;
 }
 
 .data-provider > .image.mel img {
-  width: 150px;
+  max-width: 120px;
 }
 
 .data-provider > .image.alda img {
   background-color: white;
+  padding: 4px;
+  border-radius: 4px;
+  box-sizing: border-box;
 }
 
-.data-provider {
-  display: flex;
-  justify-content: space-evenly;
-  flex-wrap: wrap;
+@media screen and (max-width: $mobileSize) {
+  .data-provider {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem 0.75rem;
+  }
+
+  .data-provider img {
+    height: 60px;
+  }
 }
 </style>

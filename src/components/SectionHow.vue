@@ -15,17 +15,50 @@
       <p
         class="mt-4"
       >
-        Une extension navigateur qui vous donne automatiquement le prix maximum estimé que vous
-        devriez payer.
+        Une extension navigateur gratuite, disponible sur Chrome et Firefox,
+        qui analyse les annonces des principaux sites de location et affiche
+        directement le prix maximum autorisé.
       </p>
-      <router-link to="/methodologie">
-        <Button
-          type="button"
-          class="text-white mt-2"
+      <p>
+        Vous préférez faire le calcul vous-même ? Le
+        <router-link
+          to="/verifiez-votre-loyer"
+          class="inline-link"
         >
-          Plus d'info
-        </Button>
-      </router-link>
+          simulateur de loyer
+        </router-link>
+        vous permet de vérifier votre loyer en quelques secondes.
+      </p>
+      <p class="coverage-title">
+        Villes et territoires couverts :
+      </p>
+      <ul class="coverage-list">
+        <li>Paris</li>
+        <li>Lille</li>
+        <li>Plaine Commune</li>
+        <li>Est Ensemble</li>
+        <li>Lyon</li>
+        <li>Bordeaux</li>
+        <li>Montpellier</li>
+        <li>Pays Basque</li>
+        <li>Grenoble</li>
+      </ul>
+      <div class="how-links">
+        <router-link to="/methodologie">
+          <Button
+            type="button"
+            class="text-white"
+          >
+            Plus d'info
+          </Button>
+        </router-link>
+        <router-link
+          to="/verifiez-votre-loyer"
+          class="how-link"
+        >
+          Vérifier mon loyer →
+        </router-link>
+      </div>
     </SectionRightPart>
   </Section>
 </template>
@@ -46,6 +79,69 @@ import { Button } from '@/shadcn/ui/button'
 }
 
 iframe {
+  width: 100%;
   max-width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border: 0;
+  border-radius: 12px;
+  display: block;
+}
+
+.inline-link {
+  color: $yellow;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+
+  &:hover {
+    color: $darkeryellow;
+  }
+}
+
+.coverage-title {
+  margin-bottom: 0.5rem;
+  color: #f7f7f5;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.coverage-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 1.5rem;
+  padding: 0;
+}
+
+.coverage-list li {
+  list-style: none;
+  margin: 0;
+  padding: 4px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+  background-color: $deepgrey;
+  color: #f7f7f5;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+}
+
+.how-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.how-link {
+  color: $yellow;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
 }
 </style>

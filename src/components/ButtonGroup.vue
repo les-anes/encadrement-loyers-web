@@ -100,4 +100,22 @@ const isFirefox = ref(typeof InstallTrigger !== "undefined")
     background-color: $darkeryellow;
   }
 }
+
+@media screen and (max-width: $mobileSize) {
+  .button-group,
+  .button-group.-firefox {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .button-group a {
+    margin-right: 0 !important;
+  }
+
+  .button-group button {
+    width: 100%;
+    justify-content: center;
+    white-space: nowrap;
+  }
+}
 </style>

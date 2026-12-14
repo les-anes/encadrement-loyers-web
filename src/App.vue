@@ -86,7 +86,10 @@
 }
 
 html,
-body {
+body,
+#app {
   margin: 0;
+  min-height: 100%;
+  background-color: $deepblack;
 }
 </style>

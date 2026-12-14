@@ -5,8 +5,8 @@
       <p>
         Selon la loi ELAN, il est possible de dépasser le prix de l'encadrement
         sous certaines conditions très strictes (garage, balcon, prestations
-        extraordinaires, etc). Les annonces notées non conformes ne le sont donc
-        peut-être pas.
+        extraordinaires, etc). Une annonce notée non conforme ne l'est donc pas
+        nécessairement.
       </p>
       <router-link to="/justification">
         <Button

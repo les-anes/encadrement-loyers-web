@@ -5,6 +5,9 @@
       <p>
         Face aux abus des loyers, nous sommes des bénévoles mobilisés pour offrir un outil gratuit et accessible à tous les locataires.
       </p>
+      <p>
+        Aucune donnée personnelle n'est collectée.
+      </p>
       <div class="nosgrossesteutés mt-10">
         <div>
           <a
@@ -72,18 +75,29 @@ import SectionTitle from "@/shared/SectionTitleItem.vue";
   display: flex;
   flex-wrap: wrap;
   justify-content: space-evenly;
+  gap: 1rem 0.5rem;
 }
 
 .nosgrossesteutés > div {
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 0 2em 2em;
+  padding: 0 1em 1.5em;
 }
 
 .nosgrossesteutés img {
   width: 75px;
   height: 75px;
   border-radius: 50%;
+}
+
+@media screen and (max-width: $mobileSize) {
+  .nosgrossesteutés {
+    justify-content: space-around;
+  }
+
+  .nosgrossesteutés > div {
+    padding: 0 0.5em 1rem;
+  }
 }
 </style>

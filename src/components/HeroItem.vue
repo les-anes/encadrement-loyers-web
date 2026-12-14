@@ -33,8 +33,33 @@
         </div>
       </h1>
       <h2>
-        Notre extension analyse les annonces pour vous indiquer si le loyer est conforme à la loi.
+        Notre extension analyse les annonces des principaux sites de location
+        et vous indique si le loyer est conforme à la loi.
       </h2>
+      <div class="hero-update">
+        <span class="hero-update-badge">À jour</span>
+        <span>
+          Les critères de l'encadrement sont révisés chaque année : nous
+          intégrons les arrêtés officiels qui mettent à jour les chiffres.
+        </span>
+      </div>
+      <div class="hero-actions">
+        <router-link
+          to="/verifiez-votre-loyer"
+          class="hero-cta hero-cta-primary"
+        >
+          Vérifier mon loyer
+        </router-link>
+        <a
+          href="#download"
+          class="hero-cta hero-cta-secondary"
+        >
+          Installer l'extension
+        </a>
+      </div>
+      <p class="hero-note">
+        Gratuit et sans collecte de données personnelles.
+      </p>
     </div>
   </div>
 </template>
@@ -117,6 +142,80 @@ onBeforeUnmount(() => {
   line-height: 32px;
 }
 
+.hero-update {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin-top: 24px;
+  padding: 8px 14px;
+  border: 1px solid rgba($yellow, 0.45);
+  border-radius: 12px;
+  background-color: rgba($yellow, 0.08);
+  color: #f7f7f5;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.hero-update-badge {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background-color: $yellow;
+  color: $deepblack;
+  font-weight: 700;
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.hero-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 22px;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.hero-cta-primary {
+  background-color: $yellow;
+  color: $deepblack;
+
+  &:hover {
+    background-color: $darkeryellow;
+  }
+}
+
+.hero-cta-secondary {
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #fff;
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+  }
+}
+
+.hero-note {
+  margin: 14px 0 0;
+  color: $lightgrey;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
 @media screen and (max-width: $mobileSize) {
   .hero-heading h1 {
     font-size: 2.5rem;
@@ -126,6 +225,25 @@ onBeforeUnmount(() => {
   .hero-heading h2 {
     font-size: 1.125rem;
     line-height: 28px;
+  }
+
+  .hero-update {
+    font-size: 0.9375rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .hero-cta {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 360px) {
+  .hero-heading h1 {
+    font-size: 1.875rem;
+    line-height: 38px;
   }
 }
 

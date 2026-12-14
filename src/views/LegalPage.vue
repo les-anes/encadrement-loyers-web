@@ -1,19 +1,14 @@
 <template>
   <Page2Wrapper :is-mounted="isMounted">
-    <div class="prose w-full max-w-3xl mx-auto p-4">
-      <div class="title">
-        <h1>
-          Aucune donnée n'est collectée par l'extension, hormis celle
-          nécessaire au calcul et à la réalisation de quelques
-          <router-link
-            to="/stats"
-            class="text-[#fdcd56]"
-          >
-            statistiques
-          </router-link>. Aucune donnée
+    <article class="doc-content">
+      <h1>Mentions légales</h1>
+      <div class="callout">
+        <p>
+          Aucune donnée n'est collectée par l'extension, hormis celle nécessaire
+          au calcul et à la réalisation de quelques
+          <router-link to="/stats">statistiques</router-link>. Aucune donnée
           utilisateur n'est collectée.
-        </h1>
-        <h1>↓</h1>
+        </p>
       </div>
       <h2>Informations légales</h2>
       <h3>1. Présentation du site.</h3>
@@ -290,9 +285,9 @@
         personnes physiques auxquelles elles s'appliquent » (article 4 de la
         loi n° 78-17 du 6 janvier 1978).
       </p>
-    </div>
+    </article>
     <div @click="isMounted = false">
-      <FixedButton>
+      <FixedButton aria-label="Retour à l'accueil">
         <StrokeIcon
           :width="'18px'"
           :height="'18px'"
@@ -316,17 +311,4 @@
 </script>
 
 <style lang="scss" scoped>
-@use "@/assets/scss/variables.scss" as *;
-
-.title {
-  padding: 3em 1em;
-  box-sizing: border-box;
-  align-items: center;
-  min-height: 100vh;
-  text-align: center;
-  display: flex;
-  justify-content: center;
-  align-content: center;
-  flex-direction: column;
-}
 </style>
