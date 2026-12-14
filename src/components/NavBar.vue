@@ -69,6 +69,25 @@
                         </li>
                         <li>
                           <NavigationMenuLink as-child>
+                            <a
+                              href="https://selection.encadrement-loyers.fr/list"
+                              target="_blank"
+                              rel="noopener noreferrer"
+                            >
+                              <NavigationMenuLink>
+                                <Button
+                                  variant="text"
+                                  type="button"
+                                  class="text-black"
+                                >
+                                  Annonces
+                                </Button>
+                              </NavigationMenuLink>
+                            </a>
+                          </NavigationMenuLink>
+                        </li>
+                        <li>
+                          <NavigationMenuLink as-child>
                             <NavigationMenuLink>
                               <Button
                                 variant="text"
@@ -124,6 +143,23 @@
                           </Button>
                         </NavigationMenuLink>
                       </RouterLink>
+                    </NavigationMenuItem>
+                    <NavigationMenuItem>
+                      <a
+                        href="https://selection.encadrement-loyers.fr/list"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        <NavigationMenuLink>
+                          <Button
+                            variant="text"
+                            type="button"
+                            class="cursor-pointer text-white"
+                          >
+                            Annonces
+                          </Button>
+                        </NavigationMenuLink>
+                      </a>
                     </NavigationMenuItem>
                     <NavigationMenuItem>
                       <NavigationMenuLink>
